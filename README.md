@@ -8,10 +8,10 @@ Control your tank, fight enemy tanks, survive attacks and try to achieve the hig
 ## 🕹️ Gameplay
 
 ### Gameplay Screenshot
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](Screenshots/gameplay.png)
 
 ### Game Over Screen
-![Game Over](screenshots/game-over.png)
+![Game Over](Screenshots/game-over.png)
 
 ## ✨ Features
 
